@@ -29,6 +29,7 @@ Outside client work I tinker with a home lab (UniFi networking, Proxmox hosts an
 I write at [mattoddie.dev](https://mattoddie.dev) about home lab networking, NixOS and AI tooling. Follow along with [RSS](https://mattoddie.dev/feed.xml).
 
 Some posts to start with:
+- [How to build an MCP server in Go](https://mattoddie.dev/ai/building-an-mcp-server/)
 - [My TV tried to dodge my UniFi DNS. So did everything else.](https://mattoddie.dev/homelab/unifi-force-local-dns/)
 - [Xcode Cloud workflows and the App Store Connect API](https://mattoddie.dev/apps/xcode-cloud-workflows/)
 
